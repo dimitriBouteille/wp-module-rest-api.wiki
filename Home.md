@@ -6,6 +6,8 @@ This module designed for developers that want to add routes to the [WordPress Re
 
 - [Installation](#installation)
 - [Basic usage](#usage)
+- [Error handling](https://github.com/dimitriBouteille/wp-module-rest-api/wiki/Errors-Handling)
+- [Permission](https://github.com/dimitriBouteille/wp-module-rest-api/wiki/Permission)
 
 ## Installation
 
