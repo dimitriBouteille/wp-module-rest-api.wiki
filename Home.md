@@ -8,6 +8,7 @@ This module designed for developers that want to add routes to the [WordPress Re
 - [Basic usage](#usage)
 - [Error handling](https://github.com/dimitriBouteille/wp-module-rest-api/wiki/Errors-Handling)
 - [Permission](https://github.com/dimitriBouteille/wp-module-rest-api/wiki/Permission)
+- [Route Loader Options](https://github.com/dimitriBouteille/wp-module-rest-api/wiki/RouteLoaderOptions)
 
 ## Installation
 
@@ -60,7 +61,7 @@ $loader->register();
 
 
 > [!NOTE]
-> You can pass as the second argument of RouteLoader an option object: [read the documentation](doc/options.md).
+> You can pass as the second argument of RouteLoader an option object: [read the documentation](https://github.com/dimitriBouteille/wp-module-rest-api/wiki/RouteLoaderOptions).
 
 Now you have initialized the module, you just need to create your first route in the routes folder.
 
