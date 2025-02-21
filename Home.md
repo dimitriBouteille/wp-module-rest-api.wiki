@@ -1,6 +1,6 @@
 Welcome to the wp-module-rest-api wiki!
 
-WordPress module designed for developers that want to add routes to the [WordPress Rest API](https://developer.wordpress.org/rest-api/) in a few moments.
+This module designed for developers that want to add routes to the [WordPress Rest API](https://developer.wordpress.org/rest-api/) in a few moments.
 
 **Documentation**
 
